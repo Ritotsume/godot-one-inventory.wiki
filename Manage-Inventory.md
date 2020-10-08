@@ -41,18 +41,6 @@ To add the bone key to the inventory use the `add_item` method, like this:
 
 The first parameter is the item key, the second parameter is the dictionary that contains information about the item (the item).
 
-## Deleting an item from the inventory
-
-To delete an item use the `dec_item` method, like this:
-
-`inventory.dec_item("bone_key", 1)`, where:
-
-The first parameter is the item key, the second parameter is the quantity of that item that will be deleted.
-
->This method will return:
->- 0, if the item does not exist or the quantity entered in the second parameter extinguishes the item.
->- An integer, which will represent the remaining quantity of the item.
-
 ## Managing coins
 
 ### Adding coins
