@@ -18,11 +18,11 @@ You can delete the entire inventory if you wish. To do this, use the `delete_all
 
 >Attention! This will erase the **entire** inventory.
 
-## Getting the equipped item
+## Getting the equipped items
 
-If you need to know which item is equipped, for example, when the player encounter such an enemy and has a certain item equipped, will receive +10% damage. Use the `get_equipped_item` method for this:
+If you need to know which items are equipped, for example, when the player encounter such an enemy and has a certain item equipped, will receive +10% damage. Use the `get_equipped_items` method for this:
 
-`inventory.get_equipped_item()`
+`inventory.get_equipped_items()`
 
 The method will return a dictionary containing the item with all its attributes.
 
